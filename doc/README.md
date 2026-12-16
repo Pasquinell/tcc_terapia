@@ -92,6 +92,7 @@ Cifras: 26 bloques, 33 scrollies con diagrama, 26 preguntas de autoevaluación, 
 - Tipografías (Google Fonts): **Instrument Serif** (títulos), **Literata** (cuerpo), **Space Grotesk** (etiquetas y diagramas). Sin conexión caen a Georgia / system-ui.
 - Modo oscuro automático por `prefers-color-scheme` y botón (se guarda en `localStorage` con try/catch).
 - Responsive: en ≤ 900 px el diagrama queda fijo arriba (máx. 50 vh) y los pasos pasan por debajo; en ≤ 820 px se ocultan la regla y el aviso «avanza N años».
+- **Alturas en `--vh`, no en `vh`.** Pasos, diagrama fijo, portada y portadillas usan `calc(var(--vh,1vh)*N)`. `--vh` se fija en el `<script>` del `<head>` con `innerHeight/100` y sólo se recalcula si cambia el ancho (rotación). Motivo: con los pasos medidos en `vh`, que la barra del navegador del iPad aparezca u oculte cambiaba el alto de todos los pasos y la página «saltaba» varias secciones mientras se scrolleaba. Medido en Chrome emulado a 820×1180 con −60 px de alto: la última sección se corría 6860 px antes y 0 px después (también a 1180×820). No usar `vh` nuevo en elementos dentro del flujo. Mismo arreglo que en `psico-y-salud`.
 
 ## 7. Cómo funciona el código
 
