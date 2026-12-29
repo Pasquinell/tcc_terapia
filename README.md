@@ -34,3 +34,7 @@ No se incluyeron retratos de Skinner, Wolpe, Linehan ni Hayes: no se encontraron
 ## Citas y fuentes
 
 Las citas marcadas ⚑ se cotejaron literalmente con el original (se muestra el texto en inglés y una traducción propia). Las marcadas ≈ son paráfrasis o citas vistas sólo en fuentes secundarias. Cada bloque tiene su lista de fuentes con enlaces, y al final hay una bibliografía general.
+
+## Índice general
+
+Esta guía forma parte de [Guías de Psicología Udelar](https://pasquinell.github.io/guias-psicologia/). El repo que indexa todas las guías es [`guias-psicologia`](https://github.com/Pasquinell/guias-psicologia).
