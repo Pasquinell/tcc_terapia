@@ -6,4 +6,4 @@ Site about the history and clinical practice of CBT. It does not belong to any c
 
 ## Index
 
-This site is indexed by the repo `guias-psicologia` (https://github.com/Pasquinell/guias-psicologia), published at https://pasquinell.github.io/guias-psicologia/. Its card is under "Por gusto". If this site changes its name, URL or scope, or is removed, update the index too: the steps are in that repo's `CLAUDE.md`.
+This site is indexed by the repo `guias-psicologia` (https://github.com/Pasquinell/guias-psicologia), published at https://pasquinell.github.io/guias-psicologia/. Its card is under "Formación complementaria". If this site changes its name, URL or scope, or is removed, update the index too: the steps are in that repo's `CLAUDE.md`.
